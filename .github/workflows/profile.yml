@@ -1,0 +1,62 @@
+name: Regenerate profile cards
+
+on:
+  schedule:
+    - cron: "47 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile.yml"
+      - "profile/src/**"
+      - "profile/test/**"
+      - "profile/templates/**"
+      - "profile/data/profile.json"
+      - "profile/assets/fonts/**"
+      - "profile/assets/icons/socials.json"
+      - "profile/package*.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.repository == 'NirajSalunke/NirajSalunke' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: profile/package-lock.json
+
+      - name: Install dependencies
+        working-directory: profile
+        run: npm ci
+
+      - name: Regenerate
+        working-directory: profile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: npm run generate -- --public --require-fresh
+
+      - name: Validate profile
+        working-directory: profile
+        run: npm test
+
+      - name: Commit updated cards
+        run: |
+          git add README.md profile/dist/cards profile/data/stats.json profile/assets/icons/skillicons
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh profile cards"
+          git push origin HEAD:main

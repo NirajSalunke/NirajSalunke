@@ -1,0 +1,123 @@
+{
+  "name": "Niraj Salunke",
+  "handle": "NirajSalunke",
+  "headline": "Full-stack Software Engineer",
+  "tagline": "Scalable backends, full-stack web apps, and AI-powered products.",
+  "location": "Pune, India",
+  "website": "https://niraj-salunke.runs-on.dev",
+  "email": "ctrlaltniraj@gmail.com",
+  "availability": "Open to collaboration",
+  "now": "Building SpecAI and finishing Computer Engineering at PICT.",
+  "experience": [
+    {
+      "role": "Software Engineering Intern",
+      "company": "BNY Mellon",
+      "start": "2026-06",
+      "end": "2026-08",
+      "highlights": [
+        "Built ETL pipelines and backend microservices",
+        "Developed a configuration-driven charge engine"
+      ]
+    },
+    {
+      "role": "Software Engineering Intern",
+      "company": "Valnee Solutions LLP",
+      "start": "2026-01",
+      "end": "2026-04",
+      "highlights": [
+        "Built analytics APIs and keyword analysis for ReachSaga AI",
+        "Implemented backlink outreach with retries and audit history"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.E. Computer Engineering · 9.55 CGPA",
+      "school": "Pune Institute of Computer Technology",
+      "year": "2023–2027"
+    },
+    {
+      "degree": "Higher Secondary Certificate (HSC)",
+      "school": "Pratibha College, Pune",
+      "year": "2021–2023"
+    }
+  ],
+  "projects": [
+    {
+      "name": "SpecAI",
+      "description": "An AI workspace that captures scattered project context and makes it searchable.",
+      "stack": [
+        "TypeScript",
+        "Next.js"
+      ],
+      "repo": "NirajSalunke/SpecAI",
+      "url": "https://spec-ai.runs-on.dev"
+    },
+    {
+      "name": "ReachSaga AI",
+      "description": "An SEO and answer-engine optimization platform with keyword scoring and backlink outreach.",
+      "stack": [
+        "TypeScript",
+        "Hono",
+        "GCP"
+      ],
+      "url": "https://reachsaga.com/"
+    },
+    {
+      "name": "EchoEd AI",
+      "description": "Multilingual campus Q&A with voice, source-backed answers, and an admin dashboard.",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "FastAPI"
+      ],
+      "repo": "NirajSalunke/EchoEd-AI",
+      "url": "https://echoai-inky.vercel.app/"
+    }
+  ],
+  "linkedin": {
+    "experience": "https://www.linkedin.com/in/niraj-salunke-6233b8284/details/experience/"
+  },
+  "socials": [
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "handle": "@NirajSalunke",
+      "url": "https://github.com/NirajSalunke"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "handle": "Niraj Salunke",
+      "url": "https://www.linkedin.com/in/niraj-salunke-6233b8284/"
+    },
+    {
+      "label": "Website",
+      "icon": "website",
+      "handle": "Portfolio",
+      "url": "https://niraj-salunke.runs-on.dev"
+    },
+    {
+      "label": "npm",
+      "icon": "npm",
+      "handle": "ctrlaltniraj",
+      "url": "https://www.npmjs.com/~ctrlaltniraj"
+    },
+    {
+      "label": "LeetCode",
+      "icon": "leetcode",
+      "handle": "ctrl_alt_neeraj",
+      "url": "https://leetcode.com/u/ctrl_alt_neeraj/"
+    }
+  ],
+  "skillicons": {
+    "dev": "ts,js,go,py,java,cpp,react,nextjs,nodejs,fastapi,tailwind,html,css",
+    "infra": "postgres,mongodb,supabase,redis,docker,aws,gcp,azure,vercel,githubactions",
+    "tools": "git,github,npm,pnpm,vscode,idea,figma,postman"
+  },
+  "latest_repo_exclude": [
+    "NirajSalunke",
+    "echoedai",
+    "Project1"
+  ]
+}
