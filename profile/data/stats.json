@@ -44,7 +44,7 @@
     "url": "https://github.com/NirajSalunke/SpecAI",
     "description": "Multi-tenant knowledge base that captures scattered project context from Jira, Confluence, GitHub and the browser into one searchable place, with AI agents for docs, insights and Q&A, and role-based team sharing.",
     "language": "TypeScript",
-    "stars": 0,
+    "stars": 1,
     "pushedAt": "2026-12-23"
   },
   "projects": {
@@ -61,7 +61,7 @@
       "url": "https://github.com/NirajSalunke/SpecAI",
       "description": "Multi-tenant knowledge base that captures scattered project context from Jira, Confluence, GitHub and the browser into one searchable place, with AI agents for docs, insights and Q&A, and role-based team sharing.",
       "language": "TypeScript",
-      "stars": 0,
+      "stars": 1,
       "pushedAt": "2026-12-23"
     }
   },
@@ -1910,13 +1910,18 @@
         "date": "2026-12-30",
         "contributionCount": 0,
         "weekday": 3
+      },
+      {
+        "date": "2026-12-31",
+        "contributionCount": 0,
+        "weekday": 4
       }
     ]
   },
   "repos": {
     "total": 23,
     "public": 23,
-    "stars": 4,
+    "stars": 5,
     "forks": 3,
     "publicLanguages": [
       {
