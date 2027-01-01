@@ -20,6 +20,10 @@
     {
       "year": 2026,
       "count": 585
+    },
+    {
+      "year": 2027,
+      "count": 0
     }
   ],
   "oss": {
@@ -1915,6 +1919,11 @@
         "date": "2026-12-31",
         "contributionCount": 0,
         "weekday": 4
+      },
+      {
+        "date": "2027-01-01",
+        "contributionCount": 0,
+        "weekday": 5
       }
     ]
   },
